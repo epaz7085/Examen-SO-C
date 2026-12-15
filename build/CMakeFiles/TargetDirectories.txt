@@ -1,0 +1,3 @@
+/workspaces/Examen-SO-C/build/CMakeFiles/examen_sistemas_operativos_c.dir
+/workspaces/Examen-SO-C/build/CMakeFiles/edit_cache.dir
+/workspaces/Examen-SO-C/build/CMakeFiles/rebuild_cache.dir

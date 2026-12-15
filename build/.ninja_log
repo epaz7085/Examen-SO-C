@@ -1,0 +1,12 @@
+# ninja log v5
+1	438	1797300904964963512	CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o	2ac96a0529c7a723
+2	796	1797300905322963508	CMakeFiles/examen_sistemas_operativos_c.dir/main.cpp.o	69926985a0ff3e67
+796	865	1797300905390963507	examen_sistemas_operativos_c	f6440c19d612ebfb
+2	275	1797301044285962071	CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o	2ac96a0529c7a723
+275	341	1797301044349962070	examen_sistemas_operativos_c	f6440c19d612ebfb
+2	271	1797301208139960376	CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o	2ac96a0529c7a723
+271	348	1797301208214960375	examen_sistemas_operativos_c	f6440c19d612ebfb
+3	280	1797301504299957313	CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o	2ac96a0529c7a723
+280	345	1797301504363957312	examen_sistemas_operativos_c	f6440c19d612ebfb
+3	314	1797301619666956120	CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o	2ac96a0529c7a723
+314	379	1797301619730956119	examen_sistemas_operativos_c	f6440c19d612ebfb

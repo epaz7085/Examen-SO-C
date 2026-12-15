@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/workspaces/Examen-SO-C/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/examen_sistemas_operativos_c.dir/examen.cpp.o -c /workspaces/Examen-SO-C/examen.cpp",
+  "file": "/workspaces/Examen-SO-C/examen.cpp"
+},
+{
+  "directory": "/workspaces/Examen-SO-C/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/examen_sistemas_operativos_c.dir/main.cpp.o -c /workspaces/Examen-SO-C/main.cpp",
+  "file": "/workspaces/Examen-SO-C/main.cpp"
+}
+]
